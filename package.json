@@ -1,0 +1,21 @@
+{
+  "name": "microprofile.cxx",
+  "version": "4.2025.11",
+  "description": "microprofile is an embeddable profiler; Jonas Meyer (2013).",
+  "keywords": [
+    "c",
+    "library",
+    "profiler",
+    "microprofile"
+  ],
+  "homepage": "https://github.com/nodef/microprofile.cxx#readme",
+  "bugs": {
+    "url": "https://github.com/nodef/microprofile.cxx/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodef/microprofile.cxx.git"
+  },
+  "license": "MIT",
+  "main": "microprofile.h"
+}
